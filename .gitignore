@@ -12,6 +12,19 @@ dist
 dist-ssr
 *.local
 
+# Environment Variables
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+
+# Sensitive Configuration Files
+backend/config/firebase-service-account.json
+backend/config/google-fit-tokens.json
+**/firebase-service-account*.json
+**/*-firebase-adminsdk-*.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
